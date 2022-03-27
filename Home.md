@@ -22,28 +22,26 @@ Buttons:
 C1, C2, and C3 buttons on the DJI controller is mapped to CH 5, 6, and 7 on the RC to QGC or MavProxy/DroneKit
 CH 8 = the AI button, this allows the user to start additional functionality on the PC without having to move the focus from the controller. In Dronekit you can subscribe to these buttons to activate functions...
 
-# RosettaDrone 2 is now updated to DJI SDK 4.13...
+# RosettaDrone 2 is now updated to DJI SDK 4.16.1...
 ## 3. Des. 2020: Main is merged with the work branch, thanks for all the help.
 
-Rosetta Drone 2 tested on **DJI Air, Mavic 2, and Matrice 210 V2 with X7 camera** series 
-and supports Android 5.1 and newer, with DJI SDK 4.13.0 and Androidx lib
+Rosetta Drone 2 tested on **DJI Air, Mavic 2, Mavic 2 Enterprise Advanced, and Matrice 210 V2 with X7 camera** series 
+and supports Android 5.1 and newer, with DJI SDK 4.16.1 and Androidx lib
 
 =======
 
 ## The project works with QGroundcontrol.
 No Video on the Mavic-Air at the moment, but working on it...
 
-
-### **Please create issues and create PR on this fork.** 
+### **Please create issues and create PR on this fork.**
 
 ![Image of Opening screen](images/IMG_4176.png)
 Opening screen requires DJI login the first time...
-  
 
 This version has implemented the new video stream method in DJI SDK that requires quite a few modifications. It also includes all the latest libraries and Androidx.
-In the unstable code, there is also the DJI simulator, to enable testing in the lab. Android Studio is now updated to 3.6
+In the unstable code, there is also the DJI simulator, to enable testing in the lab. Android Studio is now updated to 2020.3.1.
 
-Rosetta Drone is a Mavlink wrapper for the DJI SDK, which allows users to fly DJI drones using Mavlink-speaking ground control stations. In theory, it should work with any Mavlink GCS, but all testing so far has been done with QGroundControl. 
+Rosetta Drone is a Mavlink wrapper for the DJI SDK, which allows users to fly DJI drones using Mavlink-speaking ground control stations. In theory, it should work with any Mavlink GCS, but all testing so far has been done with QGroundControl.
 
 *** IMPORTANT SAFETY NOTE *** Due to imperfect translation between DJI and Mavlink, props may begin spinning at unexpected times. Always treat props as if they are live. Use Rosetta Drone's "safety" feature, which *should* prevent the drone from acknowledging unexpected GCS arm or takeoff commands.
 
